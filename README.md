@@ -46,13 +46,11 @@
 
 <br>
 
-## GitHub Stats
+<br>
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=ravenstorm23&theme=tokyonight&no-frame=true&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=ravenstorm23&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ravenstorm23&style=for-the-badge&color=2196F3" alt="Profile Views" />
+</div>
 
 <br>
 
