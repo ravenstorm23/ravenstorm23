@@ -49,12 +49,11 @@
 ## GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/ravenstorm23">
-    <img src="https://github-readme-stats.vercel.app/api?username=ravenstorm23&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Santiago's GitHub Stats" />
-  </a>
-  <a href="https://github.com/ravenstorm23">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravenstorm23&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-  </a>
+
+[![Santiago's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ravenstorm23&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/ravenstorm23)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ravenstorm23&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/ravenstorm23)
+
 </div>
 
 <br>
