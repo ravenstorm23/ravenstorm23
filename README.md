@@ -72,10 +72,10 @@ A computer vision project designed to bridge communication gaps.
 - **Tech**: Python, MediaPipe, ResNet18.
 - **Goal**: Real-time translation of sign language gestures into text/speech.
 
-### 🐾 **ConexVet**
-A comprehensive web system for veterinary management.
+### � **CuidApp**
+A platform dedicated to the care of the elderly, featuring dual interfaces.
 - **Tech**: HTML, CSS, JavaScript, Node.js.
-- **Focus**: Streamlining appointments, patient records, and inventory management.
+- **Focus**: Connecting caregivers and elders with specialized interfaces for each user role (Elderly & Caregiver).
 
 ### 🤖 **Automation Scripts**
 Various Python scripts to automate daily tasks, simplify workflows, and enhance productivity.
