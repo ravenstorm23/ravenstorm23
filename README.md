@@ -48,9 +48,11 @@
 
 ## GitHub Stats
 
-[![Santiago's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ravenstorm23&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/ravenstorm23)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=ravenstorm23&theme=tokyonight&no-frame=true&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ravenstorm23&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/ravenstorm23)
+<br/>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=ravenstorm23&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 <br>
 
