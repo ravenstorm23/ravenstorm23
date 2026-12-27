@@ -1,126 +1,167 @@
- <escape> <div align="center">
-
 # Santiago Taborda Valencia
 
+<p align="center">
+  <strong>Junior Managed Security Services Engineer | Cloud Security | Runtime Protection</strong>
+</p>
+
+<p align="center">
+  Medellín, Colombia 🇨🇴
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/santiago-taborda-valencia/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/ravenstorm23">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## About Me
+
+I'm a Systems Engineering student and Junior Managed Security Services Engineer at **Netdata Colombia**, focused on enterprise cybersecurity, cloud workload protection, runtime security, and security operations.
+
+My professional experience involves working with **Palo Alto Networks security technologies**, supporting enterprise environments through security monitoring, threat investigation, runtime protection, policy management, and cloud security operations.
+
+I have hands-on experience with:
+
+- **Cortex XSIAM:** Security monitoring, alert investigation, XQL queries, threat analysis, dashboards, and incident management.
+- **Cortex XDR:** Endpoint security, detection analysis, incident investigation, and security event validation.
+- **Cortex Cloud:** Cloud workload protection, security agent deployment, policy configuration, and runtime security.
+- **Prisma Cloud Runtime Security:** Container and Kubernetes runtime protection, workload monitoring, and security policy evaluation.
+
+I also explore cloud-native security architectures, container protection, AWS workloads, and the integration of security technologies into modern infrastructures.
+
+My interests are centered around building secure environments through **Cloud Security, Detection Engineering, Runtime Protection, Security Automation, and Artificial Intelligence applied to Cybersecurity.**
+
+---
+
+## Professional Experience
+
+### Junior Managed Security Services Engineer | Netdata Colombia
+
+**April 2026 – Present**
+
+Working with enterprise security environments, supporting managed security services and cloud security operations.
+
+**Security Operations & Threat Detection**
+- Security alert monitoring, triage, prioritization, and investigation.
+- Incident analysis, technical documentation, and escalation according to SLAs.
+- Security event validation and false-positive analysis.
+- Working with Cortex XSIAM and XQL for security data investigation.
+- Monitoring and analyzing security events across cloud-native environments.
+
+**Cloud & Runtime Security**
+- Working with Cortex Cloud and Prisma Cloud Runtime Security.
+- Security agent deployment and policy configuration.
+- Runtime protection evaluation for containerized workloads.
+- Security monitoring across Kubernetes environments, including Amazon EKS and Azure AKS.
+- Technical assessments of cloud workload protection capabilities in AWS environments, including ECS Fargate and Lambda.
+
+**Security Engineering**
+- Security platform integration and configuration.
+- Runtime protection policy evaluation.
+- Technical troubleshooting and vendor escalation.
+- Security documentation, reporting, and operational improvements.
+
+---
+
+## Security Technologies
+
+### Palo Alto Networks
+
 <p>
-  <b>Systems Engineering Student | Junior Cybersecurity Engineer | Security Operations & Automation</b>
+<img src="https://img.shields.io/badge/Cortex_XSIAM-00529B?style=for-the-badge&logo=paloaltonetworks&logoColor=white" />
+<img src="https://img.shields.io/badge/Cortex_XDR-00529B?style=for-the-badge&logo=paloaltonetworks&logoColor=white" />
+<img src="https://img.shields.io/badge/Cortex_Cloud-00529B?style=for-the-badge&logo=paloaltonetworks&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma_Cloud-00529B?style=for-the-badge&logo=paloaltonetworks&logoColor=white" />
 </p>
+
+### Cloud & Infrastructure Security
 
 <p>
-  Medellín, Colombia
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
-<br>
+### Security Operations & Network Security
 
-<p align="center" width="80%">
-  Systems Engineering student and cybersecurity professional focused on <b>Security Operations, Managed Security Services, Threat Detection, and Incident Analysis</b>. Experienced in security monitoring, incident triage, investigation, escalation, and enterprise security platforms. Interested in strengthening security posture through threat intelligence, network security, detection engineering, and automation. Constantly exploring the intersection of <b>Cybersecurity, Artificial Intelligence, and Software Development</b> to build practical security solutions.
+<p>
+<img src="https://img.shields.io/badge/XQL-00529B?style=for-the-badge&logo=paloaltonetworks&logoColor=white" />
+<img src="https://img.shields.io/badge/Fortinet-C01F26?style=for-the-badge&logo=fortinet&logoColor=white" />
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-000000?style=for-the-badge&logo=mitre&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
 </p>
 
-</div>
+---
 
-<br>
+## Development & Automation
 
-## Security Focus
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
 
-<div align="center">
-
-  <img src="https://img.shields.io/badge/Security_Operations-0A66C2?style=for-the-badge&logo=security&logoColor=white" alt="Security Operations" />
-  <img src="https://img.shields.io/badge/Threat_Detection-8B0000?style=for-the-badge&logo=target&logoColor=white" alt="Threat Detection" />
-  <img src="https://img.shields.io/badge/Incident_Analysis-333333?style=for-the-badge&logo=thehive&logoColor=white" alt="Incident Analysis" />
-  <img src="https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Security" />
-  <img src="https://img.shields.io/badge/Security_Automation-6A5ACD?style=for-the-badge&logo=python&logoColor=white" alt="Security Automation" />
-
-</div>
-
-<br>
-
-## Technical Arsenal
-
-<div align="center">
-
-### Security & Defense
-
-<img src="https://img.shields.io/badge/Palo_Alto_Networks-FF6600?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Palo Alto Networks" />
-<img src="https://img.shields.io/badge/Cortex_XSIAM-003A70?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Cortex XSIAM" />
-<img src="https://img.shields.io/badge/Fortinet-C01F26?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet" />
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-000000?style=for-the-badge&logo=mitre&logoColor=white" alt="MITRE ATT&CK" />
-
-<br>
-
-### Development & Automation
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-
-<br>
-
-### Infrastructure & Systems
-
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-
-<br>
-
-### Artificial Intelligence & Computer Vision
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
-
-</div>
-
-<br>
+---
 
 ## Featured Projects
 
-### Sign Language Translator
+### Signa – Colombian Sign Language Translator
 
-Computer vision application developed using **Python, MediaPipe, and ResNet18** to recognize sign language gestures and translate them into text and speech. Focused on leveraging machine learning and accessible technology to reduce communication barriers.
+An AI-powered computer vision application designed to recognize Colombian Sign Language (LSC) gestures in real time.
 
-### CuidApp
+**Technologies:** Python, PyTorch, ResNet18, MediaPipe, OpenCV, Deep Learning.
 
-Web platform focused on elderly care management, providing specialized interfaces for patients and caregivers, supporting monitoring, communication, and information management through a Node.js-based backend.
+Repository: [Traductor_de_se-as](https://github.com/ravenstorm23/Traductor_de_se-as)
 
-### Security Research & Automation
+### ARTEX – Security Research
 
-Personal cybersecurity labs, Python automation scripts, security experiments, and tools focused on network analysis, API integrations, system utilities, and improving security investigation workflows.
+Exploration of AI-assisted security research and automated analysis workflows.
 
-<br>
+Repository: [ARTEX](https://github.com/ravenstorm23/ARTEX)
 
-## Current Interests
+### Cybersecurity Portfolio
 
-<div align="center">
+Personal cybersecurity projects, technical research, security experiments, and practical learning environments.
 
-<img src="https://img.shields.io/badge/Blue_Team-0078D4?style=flat-square" alt="Blue Team" />
-<img src="https://img.shields.io/badge/SOC-222222?style=flat-square" alt="SOC" />
-<img src="https://img.shields.io/badge/Threat_Intelligence-8B0000?style=flat-square" alt="Threat Intelligence" />
-<img src="https://img.shields.io/badge/Detection_Engineering-674EA7?style=flat-square" alt="Detection Engineering" />
-<img src="https://img.shields.io/badge/Cloud_Security-FF9900?style=flat-square" alt="Cloud Security" />
-<img src="https://img.shields.io/badge/AI_for_Security-00A67D?style=flat-square" alt="AI for Security" />
+Repository: [Cybersecurity Portfolio](https://github.com/ravenstorm23/cybersecurity-portafolio)
 
-</div>
+---
 
-<br>
+## Certifications & Continuous Learning
 
-## Connect
+My learning path includes training and certifications from:
 
-Interested in cybersecurity, security operations, threat detection, automation, AI, and collaborative technical projects.
+- Palo Alto Networks
+- Microsoft
+- Cisco
+- ISC2
+- Google Cloud
+- Coursera
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/santiago-taborda-valencia-4b15001ab/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+Currently focused on advancing my expertise in Cortex security technologies, cloud workload protection, Kubernetes security, and detection engineering.
 
-<br>
+---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ravenstorm23&style=for-the-badge&color=2196F3" alt="Profile Views" />
-</div> </escape> 
+## Areas of Interest
+
+Cloud Security · Runtime Protection · Threat Detection · Security Operations · XDR · SIEM · Kubernetes Security · Container Security · AWS Security · Detection Engineering · Security Automation · AI for Cybersecurity
+
+---
+
+<p align="center">
+  <i>Building, researching, experimenting, and continuously learning to make digital environments more secure.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ravenstorm23&style=for-the-badge&color=00529B" alt="Profile Views" />
+</p>
